@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/phishing-url-detector",
     "url": "https://github.com/TasnimPuc/phishing-url-detector",
-    "generated": "2026-11-27T15:30Z",
+    "generated": "2026-11-30T04:42Z",
     "window_days": 90,
     "description": "Real-time phishing URL detector: char-CNN on the raw URL string \u2192 ONNX + Chrome extension (runs fully offline in the browser)",
     "topics": [
@@ -23,10 +23,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-26T04:32:07Z",
-    "pushed": "2026-11-27T15:29:29Z",
-    "days_since_push": 0.0,
-    "commits_window": 4,
-    "commits_year": 4,
+    "pushed": "2026-11-27T15:30:08Z",
+    "days_since_push": 2.55,
+    "commits_window": 5,
+    "commits_year": 5,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -57,8 +57,8 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 3,
-    "ci_success_rate": 1.0,
+    "ci_runs": 6,
+    "ci_success_rate": 0.833,
     "releases": 0,
     "last_release": null,
     "days_since_release": null,
@@ -70,7 +70,7 @@
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 18.4,
+        "score": 19.0,
         "max": 25
       },
       "community": {
@@ -82,7 +82,7 @@
         "max": 20
       },
       "ci": {
-        "score": 12.0,
+        "score": 11.0,
         "max": 15
       },
       "releases": {
